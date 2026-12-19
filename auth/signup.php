@@ -24,7 +24,11 @@
                 extract($_POST);
                 require_once "../utils/functions.php";
                 if(!emailExists($email)){
-                    
+                    $insert = database()->prepare("insert into users values(?,?,?,?)");
+                    $insert->execute([$firstName,$lastName,$email,$age]);
+                }
+                else {
+                    echo "Ce login Existe deja , Veuillez en trouver un autre !";
                 }
             }
         }

@@ -6,6 +6,4 @@
         $num_rows = $query->rowCount();
         return $num_rows;
     }
-
-    
 ?>
