@@ -1,0 +1,48 @@
+.container {
+    max-width : 1280px;
+    margin : auto;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    display: flex;
+    gap: 21px;
+}
+
+.link {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.header-content {
+   display: flex;
+   justify-content: space-between;
+   
+}
+
+header {
+    height: 100px;
+    background-color: #F7F4EB;
+    border-top : 3px solid black;
+    border-bottom : 3px solid black;
+}
+
+main {
+    min-height: calc(100vh - 200px);
+}
+
+footer {
+    height: 100px;
+    background-color: #F7F4EB;
+    border-top : 3px solid black;
+    border-bottom : 3px solid black;
+}
+.utility {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
