@@ -57,6 +57,29 @@ header {
 
 .main {
     min-height: calc(100vh - 211px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    width: 300px;
+    background-color: white;
+    border: 1.75px solid black;
+    box-shadow: 9px 16px 12px 0px;
+    padding: 50px 0px 40px;
+    border-radius: 8px;
+}
+
+.form > input {
+    width: 230px;
+    padding: 4px;
+    margin: 10px;
 }
 
 footer {
