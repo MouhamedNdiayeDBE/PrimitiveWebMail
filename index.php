@@ -17,8 +17,8 @@
                 </div>
                 
                 <ul class="link">
-                    <li><a href="">Login</a></li>
-                    <li><a href="">Signup</a></li>
+                    <li><a href="auth/login.php">Login</a></li>
+                    <li><a href="auth/signup.php">Signup</a></li>
                 </ul>
             </div>
         </div>
@@ -32,9 +32,9 @@
         <div class="usefull">
             <div class="utilities">
                 <ul class="utility">
-                    <li>Ultra-rapide</li>
-                    <li>Confidentiel</li>
-                    <li>Sans distraction</li>
+                    <li><img src="img/image_f0c2e935.jpg" width="70px">Ultra-rapide</li>
+                    <li><img src="img/image_f0c2e935 (1).jpg" width="70px">Confidentiel</li>
+                    <li><img src="img/image_f0c2e935 (2).jpg" width="70px">Sans distraction</li>
                 </ul>
             </div>
         </div>

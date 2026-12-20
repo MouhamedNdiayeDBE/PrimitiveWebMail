@@ -6,11 +6,26 @@
 body {
     margin: 0;
     padding: 0;
+    background-color: #F7F4EB;
 }
 
 .logo {
     display: flex;
     gap: 21px;
+}
+
+.link a {
+    text-decoration: none;
+    margin: 32px;
+    border: 2px solid black;
+    padding: 3px;
+    background-color: bisque;
+    border-radius: 4px;
+    color:  orange;
+}
+
+.utility {
+    list-style: none;
 }
 
 .link {
@@ -51,6 +66,7 @@ footer {
     border-bottom : 3px solid black;
 }
 .utility {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    display: flex;
+    justify-content: space-between;
+    font-size: 29px;
 }
