@@ -22,7 +22,14 @@ body {
 .header-content {
    display: flex;
    justify-content: space-between;
-   
+}
+
+.logo {
+    height: 100px;
+}
+
+.logo > img {
+    width: 20%;
 }
 
 header {
@@ -30,10 +37,11 @@ header {
     background-color: #F7F4EB;
     border-top : 3px solid black;
     border-bottom : 3px solid black;
+    
 }
 
-main {
-    min-height: calc(100vh - 200px);
+.main {
+    min-height: calc(100vh - 211px);
 }
 
 footer {

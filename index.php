@@ -12,7 +12,7 @@
         <div class="container">
             <div class="header-content">
                 <div class="logo">
-                    <img src="img/logo.jpg" alt="webmail-logo" width="70px">
+                    <img src="img/logo.jpg" alt="webmail-logo">
                     <h1>Primitive Web Mail</h1>
                 </div>
                 
