@@ -37,6 +37,7 @@
             <input type="email" placeholder="Email">
             <label>Password</label>
             <input type="password" placeholder="Password">
+            &nbsp;
             <input type="submit">
             </div>
         </form>

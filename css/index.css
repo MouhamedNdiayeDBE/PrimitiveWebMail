@@ -24,10 +24,6 @@ body {
     color:  orange;
 }
 
-.utility {
-    list-style: none;
-}
-
 .link {
     display: flex;
     list-style: none;
@@ -65,21 +61,19 @@ header {
 .form {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
-    height: 180px;
+    height: 220px;
     width: 300px;
     background-color: white;
     border: 1.75px solid black;
     box-shadow: 9px 16px 12px 0px;
-    padding: 50px 0px 40px;
+    padding: 65px 0px 40px;
     border-radius: 8px;
 }
 
 .form > input {
     width: 230px;
-    padding: 4px;
-    margin: 10px;
 }
 
 footer {
@@ -92,4 +86,5 @@ footer {
     display: flex;
     justify-content: space-between;
     font-size: 29px;
+    list-style: none;
 }
