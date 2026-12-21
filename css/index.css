@@ -68,10 +68,13 @@ header {
     box-shadow: 9px 16px 12px 0px;
     padding: 65px 0px 40px;
     border-radius: 8px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .form-signup > input {
     width: 230px;
+    background-color: beige;
+    border-radius: 5px;
 }
 
 .form-login {
@@ -90,6 +93,8 @@ header {
 
 .form-login > input {
     width: 230px;
+    background-color: beige;
+    border-radius: 5px;
 }
 
 footer {
