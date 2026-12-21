@@ -32,9 +32,9 @@
         <div class="usefull">
             <div class="utilities">
                 <ul class="utility">
-                    <li><img src="img/image_f0c2e935.jpg" width="70px">Ultra-rapide</li>
-                    <li><img src="img/image_f0c2e935 (1).jpg" width="70px">Confidentiel</li>
-                    <li><img src="img/image_f0c2e935 (2).jpg" width="70px">Sans distraction</li>
+                    <li><img src="img/image_f0c2e935.jpg" width="60px">Ultra-fast</li>
+                    <li><img src="img/image_f0c2e935 (1).jpg" width="60px">Confidential</li>
+                    <li><img src="img/image_f0c2e935 (2).jpg" width="70px">Without distraction</li>
                 </ul>
             </div>
         </div>

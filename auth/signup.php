@@ -22,10 +22,9 @@
             </div>
         </div>
     </header>
-    
     <main class="main">
         <form method="POST" action="">
-            <div class="form">
+            <div class="form-signup">
             <h2>Creer un compte</h2>
             <label>First Name</label>
             <input type="text" name="firstName" placeholder="First Name">
@@ -41,21 +40,7 @@
             <input type="submit">
             </div>
         </form>
-    </main>
     
-    <footer class="footer">
-        <div class="usefull">
-            <div class="utilities">
-                <ul class="utility">
-                    <li><img src="../img/image_f0c2e935.jpg" width="70px">Ultra-rapide</li>
-                    <li><img src="../img/image_f0c2e935 (1).jpg" width="70px">Confidentiel</li>
-                    <li><img src="../img/image_f0c2e935 (2).jpg" width="70px">Sans distraction</li>
-                </ul>
-            </div>
-        </div>
-    </footer>
-</body>
-</html>
 
 <?php
     if($_SERVER['REQUEST_METHOD'] === "POST"){
@@ -64,13 +49,30 @@
                 extract($_POST);
                 require_once "../utils/functions.php";
                 if(!emailExists($email)){
-                    $insert = database()->prepare("insert into users values(?,?,?,?,?,?);");
-                    $insert->execute([2,$firstName,$lastName,$email,password_hash($password,PASSWORD_DEFAULT),$age]);
+                    $insert = database()->prepare("insert into users (firstName,lastName,email,hash,age) values(?,?,?,?,?);");
+                    $insert->execute([$firstName,$lastName,$email,password_hash($password,PASSWORD_DEFAULT),$age]);
                 }
                 else {
-                    echo "Ce login existe deja.Veuillez en trouver un autre !";
+                    echo "<pre>  This login already exists.Please choose another one !</pre>";                        
                 }
+               
             }
         }
     }
-?>
+?>  
+    </main>
+    <footer class="footer">
+        <div class="usefull">
+            <div class="utilities">
+                <ul class="utility">
+                    <li><img src="../img/image_f0c2e935.jpg" width="60px">Ultra-fast</li>
+                    <li><img src="../img/image_f0c2e935 (1).jpg" width="60px">Confidential</li>
+                    <li><img src="../img/image_f0c2e935 (2).jpg" width="70px">Without distraction</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+
