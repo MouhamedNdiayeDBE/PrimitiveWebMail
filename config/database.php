@@ -5,7 +5,7 @@
         $password = "";
         $dbname = "primitiveWebMail";
 
-        $dsn = "mysqli:host=$host;dbname=$dbname";
+        $dsn = "mysql:host=$host;dbname=$dbname";
 
         $con = new PDO($dsn,$user,$password);
         return $con;

@@ -28,15 +28,15 @@
             <div class="form">
             <h2>Creer un compte</h2>
             <label>First Name</label>
-            <input type="text" name="firstName" placeholder="Fist Name">
+            <input type="text" name="firstName" placeholder="First Name">
             <label>Last Name</label>
             <input type="text" name="lastName" placeholder="Last Name">
             <label>Age</label>
             <input type="number" name="age" placeholder="Age">
             <label>Email</label>
-            <input type="email" placeholder="Email">
+            <input type="email" name="email" placeholder="Email">
             <label>Password</label>
-            <input type="password" placeholder="Password">
+            <input type="password" name="password" placeholder="Password">
             &nbsp;
             <input type="submit">
             </div>
@@ -64,11 +64,11 @@
                 extract($_POST);
                 require_once "../utils/functions.php";
                 if(!emailExists($email)){
-                    $insert = database()->prepare("insert into users values(?,?,?,?)");
-                    $insert->execute([$firstName,$lastName,$email,$age]);
+                    $insert = database()->prepare("insert into users values(?,?,?,?,?,?);");
+                    $insert->execute([2,$firstName,$lastName,$email,password_hash($password,PASSWORD_DEFAULT),$age]);
                 }
                 else {
-                    echo "Ce login Existe deja , Veuillez en trouver un autre !";
+                    echo "Ce login existe deja.Veuillez en trouver un autre !";
                 }
             }
         }

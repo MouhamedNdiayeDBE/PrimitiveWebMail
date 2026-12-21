@@ -6,5 +6,5 @@ not null, content text not null, senderID int, constraint
 FK_Users foreign key (senderID) references Users(UserID) 
 on delete cascade on update cascade,receiverID int, 
 constraint FK_User2 foreign key (receiverID) references 
-Users(idUser) on delete cascade on update cascade, 
+Users(userID) on delete cascade on update cascade, 
 timestamp DateTime, isRead boolean);
