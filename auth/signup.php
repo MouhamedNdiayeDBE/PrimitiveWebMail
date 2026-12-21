@@ -48,7 +48,7 @@
             if(!empty($_POST['firstName']) && !empty($_POST['lastName']) && !empty($_POST['age']) && !empty($_POST['email']) && !empty($_POST['password'])){
                 extract($_POST);
                 require_once "../utils/functions.php";
-                if(!emailExists($email)){
+                if(!isEmailExists($email)){
                     $insert = database()->prepare("insert into users (firstName,lastName,email,hash,age) values(?,?,?,?,?);");
                     $insert->execute([$firstName,$lastName,$email,password_hash($password,PASSWORD_DEFAULT),$age]);
                 }

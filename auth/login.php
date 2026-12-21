@@ -42,11 +42,13 @@
             if(!empty($_POST['email']) && !empty($_POST['password'])){
                 extract($_POST);
                 require_once "../utils/functions.php";
-                if(emailExists($email)){
+                //echo verifyPassword($email,$password);
+                if(isEmailExists($email) && verifyPassword($email,$password)){
                     // redirection vers le dashboard
+                    header("location: ../primitive/users/dashboard.php");
                 }
                 else {
-                    echo "<pre>  This login does not exist.Please choose another one !</pre>";                        
+                    echo "<pre>  This login or password is incorrect.Please choose another one !</pre>";                        
                 }
                
             }
