@@ -56,6 +56,35 @@ header {
     align-items: center;
 }
 
+.dash-main {
+    display: flex;
+}
+
+.dash-func {
+    height: calc(100vh - 109px);
+    width: 38%;
+    ul {
+        list-style: none;
+        display: grid;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+        gap: 75%;
+        li {
+            a {
+                text-decoration: none;
+                color: gray;
+            }
+        }
+    }
+}
+
+.dash-msg {
+    height: calc(100vh - 109px);
+    width: 62%;
+    background-color: white;
+    
+}
+
+
 .form-signup {
     display: flex;
     flex-direction: column;

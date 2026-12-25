@@ -31,21 +31,31 @@
         </div>
     </header>
     
-    <main class="main">
-        Dashboard
+    <main class="dash-main">
+        <section class="dash-func">
+            <ul>
+                <?php
+                if(!isset($_GET['action'])){
+                     $_GET['action'] = "box";
+                }
+                ?>
+                <li><a href="?action=box"><?php if ($_GET['action'] == "box") echo "=>" ?>Box</a></li>
+                <li><a href="?action=docs"><?php if ($_GET['action'] == "docs") echo "=>" ?>Docs</a></li>
+                <li><a href="?action=market"><?php if( $_GET['action'] == "market") echo "=>" ?>Market</a></li>
+                <li><a href="?action=restaurant"><?php if($_GET['action'] == "restaurant") echo "=>" ?>Restaurant</a></li>
+                <li><a href="?action=help"><?php if($_GET['action'] == "help") echo "=>" ?>Help</a></li>
+            </ul>
+        </section>
+        <hr/>
+        <section class="dash-msg">
+            <?php
+                for($i=1;$i<=3;$i++){
+                    echo "<br/><p/><hr/>Message ".$i."<hr/>";
+                }
+
+            ?>
+        </section>
     </main>
-    
-    <footer class="footer">
-        <div class="usefull">
-            <div class="utilities">
-                <ul class="utility">
-                    <li><img src="../../img/image_f0c2e935.jpg" width="60px">Ultra-fast</li>
-                    <li><img src="../../img/image_f0c2e935 (1).jpg" width="60px">Confidential</li>
-                    <li><img src="../../img/image_f0c2e935 (2).jpg" width="70px">Without distraction</li>
-                </ul>
-            </div>
-        </div>
-    </footer>
 
 </body>
 </html>
