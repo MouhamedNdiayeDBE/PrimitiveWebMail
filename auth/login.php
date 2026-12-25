@@ -17,6 +17,7 @@
                 </div>
                 
                 <ul class="link">
+                    <li><a href="../index.php">Accueil</a></li>
                     <li><a href="signup.php">Signup</a></li>
                 </ul>
             </div>
@@ -35,6 +36,10 @@
             </div>
         </form>
     
+<?php
+    //Debut de la session
+        session_start();
+?>
 
 <?php
     if($_SERVER['REQUEST_METHOD'] === "POST"){
@@ -44,8 +49,14 @@
                 require_once "../utils/functions.php";
                 //echo verifyPassword($email,$password);
                 if(isEmailExists($email) && verifyPassword($email,$password)){
+                    // Mise en memoire de l'user
+                    $_SESSION['user'] = $email;
+
                     // redirection vers le dashboard
-                    header("location: ../primitive/users/dashboard.php");
+                    if(isset($_SESSION['user'])){
+                        header("Location: ../primitive/users/dashboard.php");
+                        exit;
+                    }
                 }
                 else {
                     echo "<pre>  This login or password is incorrect.Please choose another one !</pre>";                        
