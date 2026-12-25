@@ -35,15 +35,15 @@
         <section class="dash-func">
             <ul>
                 <?php
-                if(!isset($_GET['action'])){
-                     $_GET['action'] = "box";
-                }
+                    if(!isset($_GET['action']) || empty($_GET['action'])){
+                        $_GET['action'] = "box";
+                    }
                 ?>
-                <li><a href="?action=box"><?php if ($_GET['action'] == "box") echo "=>" ?>Box</a></li>
-                <li><a href="?action=docs"><?php if ($_GET['action'] == "docs") echo "=>" ?>Docs</a></li>
-                <li><a href="?action=market"><?php if( $_GET['action'] == "market") echo "=>" ?>Market</a></li>
-                <li><a href="?action=restaurant"><?php if($_GET['action'] == "restaurant") echo "=>" ?>Restaurant</a></li>
-                <li><a href="?action=help"><?php if($_GET['action'] == "help") echo "=>" ?>Help</a></li>
+                <li><a href="?action=box" class="box-link"><?php if ($_GET['action'] == "box") echo "=>"."<style>.box-link {background-color : gold; }</style>" ?>Box</a></li>
+                <li><a href="?action=docs" class="docs-link"><?php if ($_GET['action'] == "docs") echo "=>"."<style>.docs-link {background-color : gold; }</style>" ?>Docs</a></li>
+                <li><a href="?action=market" class="market-link"><?php if( $_GET['action'] == "market") echo "=>"."<style>.market-link {background-color : gold; }</style>" ?>Market</a></li>
+                <li><a href="?action=restaurant" class="restaurant-link"><?php if($_GET['action'] == "restaurant") echo "=>"."<style>.restaurant-link {background-color : gold; }</style>" ?>Restaurant</a></li>
+                <li><a href="?action=help" class="help-link"><?php if($_GET['action'] == "help") echo "=>"."<style>.help-link {background-color : gold; }</style>" ?>Help</a></li>
             </ul>
         </section>
         <hr/>

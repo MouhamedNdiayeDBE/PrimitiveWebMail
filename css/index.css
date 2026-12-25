@@ -62,7 +62,7 @@ header {
 
 .dash-func {
     height: calc(100vh - 109px);
-    width: 38%;
+    width: 20%;
     ul {
         list-style: none;
         display: grid;
@@ -73,13 +73,14 @@ header {
                 text-decoration: none;
                 color: gray;
             }
+            
         }
     }
 }
 
 .dash-msg {
     height: calc(100vh - 109px);
-    width: 62%;
+    width: 80%;
     background-color: white;
     
 }
