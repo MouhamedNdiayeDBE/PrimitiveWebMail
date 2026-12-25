@@ -43,14 +43,38 @@
                 <li><a href="?action=docs" class="docs-link"><?php if ($_GET['action'] == "docs") echo "=>"."<style>.docs-link {background-color : gold; }</style>" ?>Docs</a></li>
                 <li><a href="?action=market" class="market-link"><?php if( $_GET['action'] == "market") echo "=>"."<style>.market-link {background-color : gold; }</style>" ?>Market</a></li>
                 <li><a href="?action=restaurant" class="restaurant-link"><?php if($_GET['action'] == "restaurant") echo "=>"."<style>.restaurant-link {background-color : gold; }</style>" ?>Restaurant</a></li>
-                <li><a href="?action=help" class="help-link"><?php if($_GET['action'] == "help") echo "=>"."<style>.help-link {background-color : gold; }</style>" ?>Help</a></li>
+                <li><a href="?action=help" class="help-link"><?php if($_GET['action'] == "help") echo "=>"."<style>.help-link {background-color : gold;}</style>"?>Help</a></li>
             </ul>
         </section>
         <hr/>
         <section class="dash-msg">
             <?php
-                for($i=1;$i<=3;$i++){
-                    echo "<br/><p/><hr/>Message ".$i."<hr/>";
+                switch($_GET['action']){
+                    case "box": 
+                        for($i=1;$i<=3;$i++){
+                            echo "<br/><p/><hr/>box ".$i."<hr/>";
+                        }
+                        break;
+                    case "docs":
+                        for($i=1;$i<=3;$i++){
+                            echo "<br/><p/><hr/>docs ".$i."<hr/>";
+                        }
+                        break;
+                    case "market": 
+                        for($i=1;$i<=3;$i++){
+                            echo "<br/><p/><hr/>market ".$i."<hr/>";
+                        }
+                        break;
+                    case "restaurant":
+                        for($i=1;$i<=3;$i++){
+                            echo "<br/><p/><hr/>restaurant ".$i."<hr/>";
+                        }
+                        break;
+                    case "help": 
+                        for($i=1;$i<=3;$i++){
+                            echo "<br/><p/><hr/>help ".$i."<hr/>";
+                        }
+                        break;
                 }
 
             ?>
