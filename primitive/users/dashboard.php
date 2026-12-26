@@ -54,7 +54,9 @@
                         require_once "../../config/database.php";
                         
                         ///////////////Fetch Message
-                        $prep = database()->prepare("select content,isRead from message where receiverID in (select userID from users where email=?)");
+                        $prep = database()->prepare("select content,isRead from message where 
+                        receiverID in (select userID from users where email=?) 
+                        order by timestamp limit 5");
                         $prep->execute([$_SESSION['user']]);
                         $res = $prep->fetchAll();
                         if(isset($res) && !empty($res)){
