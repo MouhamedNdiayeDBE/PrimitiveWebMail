@@ -51,9 +51,20 @@
             <?php
                 switch($_GET['action']){
                     case "box": 
-                        for($i=1;$i<=3;$i++){
-                            echo "<br/><p/><hr/>box ".$i."<hr/>";
+                        require_once "../../config/database.php";
+                        
+                        ///////////////Fetch Message
+                        $prep = database()->prepare("select content,isRead from message where receiverID in (select userID from users where email=?)");
+                        $prep->execute([$_SESSION['user']]);
+                        $res = $prep->fetchAll();
+                        if(isset($res) && !empty($res)){
+                                foreach($res as $v){
+                                echo "<br/><p/><hr/>".$v['content']." | Message ";
+                                echo ($v['isRead']==1) ? "lu" : "non lu"."<hr/>";
+                                }
                         }
+                        ///////////////////////
+
                         break;
                     case "docs":
                         for($i=1;$i<=3;$i++){
